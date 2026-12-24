@@ -34,7 +34,7 @@
 						"duck": "idle",
 						"swim": "idle",
 						"swimIdle" : "idle",
-						"sit" : "idle",
+						"sit" : { "properties": { "image": "<tailFrameset>:<tailState_state>.<tailState_frame>", "offset" : [-1.75,-0.375] } },
 						"lay" : "idle"
 					},
 					"tailState": {
